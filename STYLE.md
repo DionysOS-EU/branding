@@ -16,7 +16,7 @@ Nothing is imposed. During the installation, then in "Appearance", the person ch
 ## Rules
 
 - One accent color at a time: the one of the picture, or the one the person chose. It marks what is selected and the main action.
-- App icons keep the two colors of the logo, in every theme: blue `#3F72C6` or orange `#DC5B36`. One familiar object in one color, in a few flat brush strokes with a dry end. Only the logo and the full trash have both. No outline, shadow, or shine. Readable at 16 px.
+- App icons are all in the blue of the logo, `#3F72C6`, in every theme: the accent color is left for what is selected. One familiar object, in a few flat brush strokes with a dry end. Only the logo keeps its orange, `#DC5B36`. No outline, shadow, or shine. Readable at 16 px.
 - Line icons take the color of the text, with their detail in the accent color.
 - The picture is seen on the desktop and on full screens. Windows and menus stay plain: the paint is one stroke, never a background.
 - Strokes move from right to left.
