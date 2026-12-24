@@ -8,6 +8,7 @@ Nothing is imposed. During the installation, then in "Appearance", the person ch
 | --- | --- |
 | Light | Light or dark |
 | Painted touch | On or off: brush strokes on the menu, the buttons, and what is selected |
+| Animations | On or off, for windows, menus, and apps at once |
 | Taskbar | Menu in the middle or on the left |
 | Theme | The default one, one of 32 countries (a picture and its colors), or their own picture |
 | Color | Taken from the picture, or fixed |
@@ -15,11 +16,13 @@ Nothing is imposed. During the installation, then in "Appearance", the person ch
 ## Rules
 
 - One accent color at a time: the one of the picture, or the one the person chose. It marks what is selected and the main action.
-- App icons keep the two colors of the logo, in every theme: blue `#3F72C6` or orange `#DC5B36`. One familiar object in one color, in a few flat brush strokes with a dry end. Only the logo and the full trash have both. No outline, shadow, or shine. Readable at 16 px.
+- App icons are all in the blue of the logo, `#3F72C6`, in every theme: the accent color is left for what is selected. One familiar object, in a few flat brush strokes with a dry end. Only the logo keeps its orange, `#DC5B36`. No outline, shadow, or shine. Readable at 16 px.
 - Line icons take the color of the text, with their detail in the accent color.
 - The picture is seen on the desktop and on full screens. Windows and menus stay plain: the paint is one stroke, never a background.
 - Strokes move from right to left.
-- Movements last less than 0.2 s. Only painting is longer: it covers a wait (start, opening of the session) or follows a change of picture. Afterwards nothing moves.
+- Every change of state moves, in about 0.2 s, and says where things come from: a menu comes up from the taskbar, a notification from the right, the next page from the right and the previous one from the left. What is pressed gives way.
+- Only painting is longer: it covers a wait, opens the session, or follows a change of picture.
+- At rest, nothing moves. The picture of the desktop leans by at most 12 pixels away from the pointer, and stops with it.
 - Few words: a title of one to three words, and a sentence only when someone could lose data.
 - Alegreya Sans everywhere, bold for titles.
 - A Windows user finds everything in the usual place.
